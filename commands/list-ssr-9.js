@@ -39,6 +39,46 @@ module.exports = {
                                     id: "1567622113425232022"
                                 }
                             },
+                            {
+                                "label": `聖誕俏魔王 凱薩 ★★★ (限定)`,
+                                "value": `x-caesar`,
+                                "description": `X.Caesar 2026-12-02`,
+                                "default": false,
+                                "emoji": {
+                                    name: "face_caesar05",
+                                    id: "1577639172624224296"
+                                }
+                            },
+                            {
+                                "label": `雪詠冬華 賽露西亞 ★★★ (限定)`,
+                                "value": `x-salucia`,
+                                "description": `X.Salucia 2026-12-02`,
+                                "default": false,
+                                "emoji": {
+                                    name: "face_salucia10",
+                                    id: "1577639167549112391"
+                                }
+                            },
+                            {
+                                "label": `聖夜綺想 莎琳娜 ★★★ (限定)`,
+                                "value": `xx-salina`,
+                                "description": `XX.Salina 2026-12-02`,
+                                "default": false,
+                                "emoji": {
+                                    name: "face_salina02",
+                                    id: "1577639165393244220"
+                                }
+                            },
+                            {
+                                "label": `性夜銀輝 白 ★★★ (限定)`,
+                                "value": `x-shiro`,
+                                "description": `X.Shiro 2026-12-02`,
+                                "default": false,
+                                "emoji": {
+                                    name: "face_shiro03",
+                                    id: "1577639169910636615"
+                                }
+                            },
                         ])
                 )
 
